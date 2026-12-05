@@ -86,9 +86,15 @@
     },
     "play": {
       "api_0": {
-        "web": "https://api-faa.my.id/faa/ytplay?query="
+        "web": "https://api.nexray.eu.cc/downloader/ytmp3?url=",
+        "subject": [
+          "result.url"
+        ]
       },
       "api_1": {
+        "web": "https://api-faa.my.id/faa/ytplay?query="
+      },
+      "api_2": {
         "web": "https://stylera.my.id/api/search/yts?q=",
         "subject": [
           ]
