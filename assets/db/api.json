@@ -40,6 +40,12 @@
           "result.links[0].url",
           "result.links[1].url"
         ]
+      },
+      "api_6": {
+        "web": "https://anabot.my.id/api/download/facebook?url=",
+        "subject": [
+          "response?.data?.result?.mediaItems?.[0]?.downloadInfo?.fileUrl"
+        ]
       }
     },
     "ig": {
@@ -98,6 +104,18 @@
         "web": "https://stylera.my.id/api/search/yts?q=",
         "subject": [
           ]
+      },
+      "api_3": {
+        "web":"https://api.azbry.com/api/download/ytplay2?q=",
+        "subject": [
+          "result.download"
+        ]
+      },
+      "api_4": {
+        "web": "https://api.azbry.com/api/download/ytplay?q=",
+        "subject": [
+          "result.download"
+        ]
       }
     },
     "pindl": {
@@ -131,6 +149,12 @@
         "web": "https://api.azbry.com/api/download/ytmp3?url=",
         "subject": [
           "result.download"
+        ]
+      },
+      "api_4": {
+        "web": "https://my.izuka-api.xyz/api/downloader/ytmp3?url=",
+        "subject": [
+          "result.download_url"
         ]
       }
     },
